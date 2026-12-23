@@ -1,0 +1,12 @@
+experiment,run,size,mode,threads,cutoff,time
+sort,1,100000,serial,1,10000,0.031565
+sort,1,100000,parallel,1,10000,0.014181
+sort,1,100000,parallel,2,10000,0.008300
+sort,1,100000,parallel,4,10000,0.015990
+sort,1,100000,parallel,8,10000,0.013769
+cutoff,1,100000,parallel,4,10,0.013031
+cutoff,1,100000,parallel,4,100,0.005118
+cutoff,1,100000,parallel,4,1000,0.004539
+cutoff,1,100000,parallel,4,10000,0.004716
+cutoff,1,100000,parallel,4,100000,0.009153
+cutoff,1,100000,parallel,4,1000000,0.009597

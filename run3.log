@@ -1,0 +1,23 @@
+nohup: ignoring input
+sort: size=1000000 serial threads=1 cutoff=10000
+sort: size=1000000 parallel threads=1 cutoff=10000
+sort: size=1000000 parallel threads=2 cutoff=10000
+sort: size=1000000 parallel threads=4 cutoff=10000
+sort: size=1000000 parallel threads=8 cutoff=10000
+sort: size=10000000 serial threads=1 cutoff=10000
+sort: size=10000000 parallel threads=1 cutoff=10000
+sort: size=10000000 parallel threads=2 cutoff=10000
+sort: size=10000000 parallel threads=4 cutoff=10000
+sort: size=10000000 parallel threads=8 cutoff=10000
+sort: size=100000000 serial threads=1 cutoff=10000
+sort: size=100000000 parallel threads=1 cutoff=10000
+sort: size=100000000 parallel threads=2 cutoff=10000
+sort: size=100000000 parallel threads=4 cutoff=10000
+sort: size=100000000 parallel threads=8 cutoff=10000
+cutoff: size=10000000 parallel threads=4 cutoff=10
+cutoff: size=10000000 parallel threads=4 cutoff=100
+cutoff: size=10000000 parallel threads=4 cutoff=1000
+cutoff: size=10000000 parallel threads=4 cutoff=10000
+cutoff: size=10000000 parallel threads=4 cutoff=100000
+cutoff: size=10000000 parallel threads=4 cutoff=1000000
+Done: results/results_2_3.csv and results/system_info.txt
